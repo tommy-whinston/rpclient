@@ -15,7 +15,8 @@
 ```
 .
 ├── manifest.json              # Манифест файлов клиента для лаунчера
-├── client-files/              # То, что уезжает в папку игры (.minecraft)
+├── client-files/              # То, что уезжает в папку игры (%APPDATA%\RPClient)
+│   ├── agent/                 # Собранный rpclient-agent.jar (кладётся лаунчером в agent/)
 │   ├── mods/                  # Jar-моды Fabric (пока пусто)
 │   ├── config/                # Конфиги клиента и модов
 │   └── resourcepacks/         # Ресурспаки

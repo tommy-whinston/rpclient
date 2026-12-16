@@ -4,6 +4,12 @@
   "loader": "fabric",
   "files": [
     {
+      "path": "agent/rpclient-agent.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/agent/rpclient-agent.jar",
+      "sha1": "414db9c2a43bad5663a3ec042b284b4b094b6373",
+      "size": 251885
+    },
+    {
       "path": "config/rpclient.json",
       "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/config/rpclient.json",
       "sha1": "dc2773d382f5a23d5a00d8b54fa489f7263b5123",
