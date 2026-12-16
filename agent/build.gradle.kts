@@ -1,5 +1,8 @@
+import com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar
+
 plugins {
     java
+    id("com.gradleup.shadow") version "8.3.5"
 }
 
 group = "ru.rpclient"
@@ -10,7 +13,8 @@ repositories {
 }
 
 dependencies {
-    // ASM нужен для будущих патчей байткода клиента.
+    // ASM нужен для патчей байткода клиента. В итоговом jar он будет перемещён
+    // в ru.rpclient.agent.libs.asm, чтобы не конфликтовать с ASM внутри Fabric Loader.
     implementation("org.ow2.asm:asm:9.7.1")
     implementation("org.ow2.asm:asm-commons:9.7.1")
     implementation("org.ow2.asm:asm-tree:9.7.1")
@@ -27,9 +31,15 @@ tasks.withType<JavaCompile>().configureEach {
     options.release.set(17)
 }
 
+// Обычный jar не нужен — собираем только fat-jar через shadowJar.
 tasks.jar {
+    enabled = false
+}
+
+tasks.named<ShadowJar>("shadowJar") {
     archiveBaseName.set("rpclient-agent")
     archiveVersion.set("")
+    archiveClassifier.set("")
     manifest {
         attributes(
             "Premain-Class" to "ru.rpclient.agent.RPClientAgent",
@@ -40,20 +50,18 @@ tasks.jar {
             "Implementation-Version" to project.version.toString(),
         )
     }
-    // Фат-джар: упаковываем ASM внутрь агента, чтобы ему не нужен был classpath.
-    from({
-        configurations.runtimeClasspath.get()
-            .filter { it.name.endsWith(".jar") }
-            .map { zipTree(it) }
-    }) {
-        exclude(
-            "META-INF/*.SF",
-            "META-INF/*.DSA",
-            "META-INF/*.RSA",
-            "META-INF/MANIFEST.MF",
-            "module-info.class",
-            "META-INF/versions/**/module-info.class",
-        )
-    }
-    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    relocate("org.objectweb.asm", "ru.rpclient.agent.libs.asm")
+    exclude(
+        "META-INF/*.SF",
+        "META-INF/*.DSA",
+        "META-INF/*.RSA",
+        "META-INF/MANIFEST.MF",
+        "module-info.class",
+        "META-INF/versions/**/module-info.class",
+    )
+    mergeServiceFiles()
+}
+
+tasks.build {
+    dependsOn(tasks.named("shadowJar"))
 }

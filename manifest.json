@@ -6,8 +6,8 @@
     {
       "path": "agent/rpclient-agent.jar",
       "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/agent/rpclient-agent.jar",
-      "sha1": "cb6a3c07827fa8387067788780e287074af753fa",
-      "size": 271163
+      "sha1": "ca86efff8a37fb5a12cc14bb3eb852fbbc6af6d3",
+      "size": 274215
     },
     {
       "path": "config/rpclient.json",
