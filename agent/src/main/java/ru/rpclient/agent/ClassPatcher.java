@@ -38,7 +38,7 @@ public final class ClassPatcher implements ClassFileTransformer {
     private static final String RENDER_BUTTON_DESC = "(Lnet/minecraft/class_332;IIF)V";
     private static final String UI_HOOK = "ru/rpclient/agent/hooks/UiHook";
     private static final String TITLE_HOOK = "ru/rpclient/agent/hooks/TitleScreenHook";
-    private static final String OBJECT_HOOK_DESC = "(Ljava/lang/Object;Ljava/lang/Object;IIIF)V";
+    private static final String OBJECT_HOOK_DESC = "(Ljava/lang/Object;Ljava/lang/Object;IIF)V";
 
     private static final Map<String, ClassPatch> PATCHES = Map.of(
             PRESSABLE_WIDGET, ClassPatcher::patchPressableWidget,
