@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "rpclient_agent",
+  "version": "0.1.0",
+  "name": "RPClient Agent",
+  "description": "Встроенные патчи RPClient. Подключается лаунчером через -javaagent и -Dfabric.addMods; не является обычным модом.",
+  "environment": "*"
+}
