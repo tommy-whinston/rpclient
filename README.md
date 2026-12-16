@@ -52,7 +52,8 @@
 ### Добавить мод или конфиг
 
 1. Положи файл в `client-files/mods/` или `client-files/config/`.
-2. Добавь запись в `manifest.json` (`path`, `url`, `sha1`, `size`).
+2. Запусти `python scripts/update_manifest.py` — скрипт пересоберёт `manifest.json`
+   (пути, raw-ссылки, SHA-1 и размеры) по всем файлам в `client-files/`.
 3. Убедись, что лицензия мода разрешает редистрибуцию. Если нет — позже лаунчер будет
    скачивать такие моды с Modrinth/CurseForge API, а в манифесте останется только описание.
 
