@@ -14,6 +14,12 @@
       "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/config/rpclient.json",
       "sha1": "dc2773d382f5a23d5a00d8b54fa489f7263b5123",
       "size": 173
+    },
+    {
+      "path": "mods/geckolib-fabric-1.20.1-4.8.6.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/geckolib-fabric-1.20.1-4.8.6.jar",
+      "sha1": "71a2e848724d8445d60cced5439e40155ce6d23b",
+      "size": 976843
     }
   ]
 }
