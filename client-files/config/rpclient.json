@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "client": "RPClient",
+  "version": "0.1.0",
+  "features": {
+    "hide_singleplayer": true,
+    "disable_realms": true,
+    "auto_join_server": true
+  }
+}
