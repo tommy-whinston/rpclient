@@ -16,10 +16,82 @@
       "size": 173
     },
     {
+      "path": "mods/blockbuster-2.7.3-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/blockbuster-2.7.3-1.20.1.jar",
+      "sha1": "e6434a0982aa7007448a37835f469a8d287b99fb",
+      "size": 4482575
+    },
+    {
+      "path": "mods/customvehicles-0.2.1.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/customvehicles-0.2.1.jar",
+      "sha1": "01b2b48b4a7944d2962ee2b312aa65f79d721c51",
+      "size": 847491
+    },
+    {
+      "path": "mods/examplemod-1.0.0 (1).jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/examplemod-1.0.0 (1).jar",
+      "sha1": "dcaa9df1a58d52cd3fdd86d78b16b05365af4717",
+      "size": 17090865
+    },
+    {
+      "path": "mods/fabric-api-0.92.12+1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/fabric-api-0.92.12+1.20.1.jar",
+      "sha1": "3e9cdd3e2f827ca9a259df9eb8e31949437b6bd4",
+      "size": 2137232
+    },
+    {
       "path": "mods/geckolib-fabric-1.20.1-4.8.6.jar",
       "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/geckolib-fabric-1.20.1-4.8.6.jar",
       "sha1": "71a2e848724d8445d60cced5439e40155ce6d23b",
       "size": 976843
+    },
+    {
+      "path": "mods/indium-1.0.36+mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/indium-1.0.36+mc1.20.1.jar",
+      "sha1": "d824614e7a173d273167969f427702f51846aca7",
+      "size": 105382
+    },
+    {
+      "path": "mods/iris-1.7.6+mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/iris-1.7.6+mc1.20.1.jar",
+      "sha1": "880c0b9ce38bb4997645793407c1801df83f4233",
+      "size": 2726899
+    },
+    {
+      "path": "mods/mappet-1.4.1-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/mappet-1.4.1-1.20.1.jar",
+      "sha1": "db456bf5db482b38df7861f2b5e899003818c0fc",
+      "size": 4893063
+    },
+    {
+      "path": "mods/modmenu-7.2.2.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/modmenu-7.2.2.jar",
+      "sha1": "099c68feeb74887cbbbd8ce9a27c6123804a2c5a",
+      "size": 721366
+    },
+    {
+      "path": "mods/sodium-extra-0.5.9+mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/sodium-extra-0.5.9+mc1.20.1.jar",
+      "sha1": "0f97ec3f395b223848a63573b1a46cbecf97f19f",
+      "size": 370701
+    },
+    {
+      "path": "mods/sodium-fabric-0.5.13+mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/sodium-fabric-0.5.13+mc1.20.1.jar",
+      "sha1": "bcdbf37d9494e405cba210d7a80ed58e756297b5",
+      "size": 971552
+    },
+    {
+      "path": "mods/worldedit-mod-7.2.15.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/worldedit-mod-7.2.15.jar",
+      "sha1": "9c52765ca56f917ef8cbafc20e9a4f45c346508f",
+      "size": 5825402
+    },
+    {
+      "path": "mods/xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+      "url": "https://raw.githubusercontent.com/tommy-whinston/rpclient/main/client-files/mods/xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+      "sha1": "eab3fd66485e245c824de40657877c41df5d247d",
+      "size": 1451783
     }
   ]
 }
